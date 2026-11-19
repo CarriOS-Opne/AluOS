@@ -1,0 +1,5 @@
+*.obj
+*.EFI
+*.efi
+aluos.img
+kr.ttf
