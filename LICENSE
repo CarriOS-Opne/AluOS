@@ -1,0 +1,71 @@
+Octobus 부분 사용 라이선스 (Octobus Partial Use License) 1.0
+
+Copyright (c) 2026 Octobus. All rights reserved.
+연락처: handuck.carri@gmail.com
+
+────────────────────────────────────────
+1. 허용되는 것
+────────────────────────────────────────
+- 이 저장소의 소스 코드를 보고, 내려받고, 공부와 연구를 위해 고쳐 보는 것
+- 소스 코드의 "일부"를 복제해 자기 프로젝트에 쓰는 것
+  ("일부"란, 한 프로젝트에 가져가는 양이 이 저장소 전체 소스 코드의
+   10%를 넘지 않는 것을 말합니다.)
+- 일부를 쓸 때는 아래 출처 표시를 코드 안이나 README 에 남겨야 합니다.
+      이 코드의 일부는 Octobus 의 프로젝트에서 가져왔습니다.
+      https://github.com/CarriOS-Opne
+
+────────────────────────────────────────
+2. 금지되는 것
+────────────────────────────────────────
+- 저장소 전체 또는 대부분(10% 초과)을 복제해 배포하거나 공개하는 것
+- 이 프로젝트를 조금 바꾼 것을 다른 이름으로 배포하는 것
+- 이 프로젝트나 그것을 조금 바꾼 것을 자기 작품으로 공모전·대회·과제에 내는 것
+- 허락 없는 상업적 이용 (판매, 유료 서비스, 광고 수익 등)
+- 이 라이선스 문구와 저작권 표시를 지우는 것
+
+위에 적히지 않은 사용은 연락처로 미리 허락을 받아야 합니다.
+
+────────────────────────────────────────
+3. 기간
+────────────────────────────────────────
+이 라이선스의 조건은 2026년부터 340년 동안(2366년까지) 유지됩니다.
+다만 저작권 보호 기간이 법으로 더 짧게 정해져 있는 경우에는,
+법이 허락하는 가장 긴 기간 동안 유지됩니다.
+
+────────────────────────────────────────
+4. 보증 없음
+────────────────────────────────────────
+이 소프트웨어는 "있는 그대로" 제공됩니다. 사용하다 생긴 문제에 대해
+저작권자는 책임지지 않습니다.
+
+========================================================================
+English
+========================================================================
+Octobus Partial Use License 1.0
+Copyright (c) 2026 Octobus. All rights reserved.
+
+1. Allowed
+- Reading, downloading and modifying the source code for learning and research.
+- Copying PARTS of the source code into your own project. "Parts" means no
+  more than 10% of this repository's total source code per project.
+- When you copy parts, keep this notice in the code or README:
+      Parts of this code come from Octobus.
+      https://github.com/CarriOS-Opne
+
+2. Not allowed
+- Copying and distributing or publishing the whole repository or most of it
+  (more than 10%).
+- Distributing a slightly changed version under another name.
+- Submitting this project, or a slightly changed version, as your own work to
+  contests, competitions or assignments.
+- Commercial use without permission.
+- Removing this license or the copyright notice.
+
+Any other use needs permission first (handuck.carri@gmail.com).
+
+3. Term
+These terms last for 340 years from 2026 (until 2366). If the law sets a
+shorter copyright term, they last for the longest term the law allows.
+
+4. No warranty
+This software is provided "as is", without warranty of any kind.
